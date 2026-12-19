@@ -1,0 +1,22 @@
+plugins/yc-md-community.json
+  s_aab1d6deb11e40::t_bc672b8ecba761 5,23
+  s_aab1d6deb11e40::t_5b0d4b6cda4f0f 1-4,6-22,24-27
+community-plugins.json
+  s_aab1d6deb11e40::t_8ee2d47fd57351 288-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eeb4befe75e6d6decf891398f1652de1516c71e3",
+  "prompts": {},
+  "sessions": {
+    "s_aab1d6deb11e40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a289e2-d5fb-70f0-b095-420faca0902a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
