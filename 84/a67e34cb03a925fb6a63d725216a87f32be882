@@ -1,0 +1,21 @@
+community-plugins.json
+  s_342657cfaa1128::t_337a662cdeca62 288-294
+plugins/yc-knowledge-community.json
+  s_342657cfaa1128::t_337a662cdeca62 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84a67e34cb03a925fb6a63d725216a87f32be882",
+  "prompts": {},
+  "sessions": {
+    "s_342657cfaa1128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c45-6acb-7461-8d80-631a768118a2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
