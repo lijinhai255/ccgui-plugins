@@ -1,0 +1,21 @@
+community-plugins.json
+  s_a0d7cb0c3dbdd4::t_3cdcd09884ce43 293
+plugins/yc-md-community.json
+  s_a0d7cb0c3dbdd4::t_b83eae1e37c36f 5,23-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "93497f09c1b4a3e7023da48bb2d48b8145bafdab",
+  "prompts": {},
+  "sessions": {
+    "s_a0d7cb0c3dbdd4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a28c45-6acb-7461-8d80-631a768118a2",
+        "model": "unknown"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
